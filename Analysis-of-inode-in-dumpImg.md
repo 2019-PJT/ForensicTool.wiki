@@ -71,11 +71,7 @@ Inode Table: 281 - 776 -> 776-280 : 496개
 
 #### Inode bitmap
 
-![image-20200701150317370](C:%5CUsers%5Cbykwo%5CAppData%5CRoaming%5CTypora%5Ctypora-user-images%5Cimage-20200701150317370.png)
 
-![image-20200701150334696](C:%5CUsers%5Cbykwo%5CAppData%5CRoaming%5CTypora%5Ctypora-user-images%5Cimage-20200701150334696.png)
-
-![image-20200701150350385](C:%5CUsers%5Cbykwo%5CAppData%5CRoaming%5CTypora%5Ctypora-user-images%5Cimage-20200701150350385.png)
 
 참고
 
