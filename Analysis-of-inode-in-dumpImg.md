@@ -71,7 +71,7 @@ Inode Table: 281 - 776 -> 776-280 : 496개
 
 #### Inode bitmap
 
-
+![](https://github.com/2019-PJT/ForensicTool/blob/master/Assets/A-1.JPG)
 
 참고
 
